@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Contact Us | Nexora DigiSolutions')}"></head>
+<body>
+<header th:replace="~{fragments :: header('contact')}"></header>
+<main>
+  <section class="contact-hero">
+    <div class="container contact-hero-layout">
+      <div class="contact-hero-copy">
+        <span class="eyebrow">Contact Nexora</span>
+        <h1>Let’s talk about<br><span>what’s next.</span></h1>
+        <p>Have an idea, a challenge, or a goal in mind? Tell us a little about it and let’s explore the right way forward.</p>
+        <div class="contact-hero-note"><span></span>Digital marketing + website development</div>
+      </div>
+      <div class="contact-hero-art contact-photo-scene" role="group" aria-label="Digital marketing and creative office images">
+        <span class="contact-orbit contact-orbit-one" aria-hidden="true"></span>
+        <span class="contact-orbit contact-orbit-two" aria-hidden="true"></span>
+        <figure class="contact-photo-card contact-photo-main">
+          <img src="https://images.unsplash.com/photo-1587560699334-bea93391dcef?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+               alt="Customer support professional wearing a headset and working at a laptop" fetchpriority="high">
+          <figcaption><span class="contact-photo-mark" aria-hidden="true">✦</span><span>Let’s start a conversation<small>Phone · Email · WhatsApp</small></span></figcaption>
+        </figure>
+        <figure class="contact-photo-card contact-photo-analytics">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+               alt="Digital devices used for online communication and collaboration" loading="lazy">
+          <figcaption><span>Connect online</span></figcaption>
+        </figure>
+        <figure class="contact-photo-card contact-photo-office">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+               alt="Business partners discussing a project together" loading="lazy">
+          <figcaption><span>Let’s work together</span></figcaption>
+        </figure>
+        <span class="contact-art-chip contact-art-chip-one">Start a conversation</span>
+        <span class="contact-art-chip contact-art-chip-two">Marketing meets design</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-details-section">
+    <div class="container">
+      <div class="row g-4 g-xl-5 align-items-stretch">
+        <div class="col-lg-5">
+          <div class="contact-info-panel">
+            <span class="eyebrow">Get in touch</span>
+            <h2>We’d love to hear from you.</h2>
+            <p>Share what you’re working on. We’ll follow up to learn more about your needs and how Nexora may help.</p>
+            <div class="contact-cards">
+              <a class="contact-method-card" href="tel:+916303180265">
+                <span class="contact-method-icon" aria-hidden="true">☎</span>
+                <span class="contact-method-copy"><b>Phone</b><small>+91 6303180265</small></span>
+                <span class="contact-method-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-method-card" href="mailto:nexoradigisolutions07@gmail.com">
+                <span class="contact-method-icon" aria-hidden="true">✉</span>
+                <span class="contact-method-copy"><b>Email</b><small>nexoradigisolutions07@gmail.com</small></span>
+                <span class="contact-method-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-method-card" href="https://wa.me/916303180265" target="_blank" rel="noopener">
+                <span class="contact-method-icon" aria-hidden="true">WA</span>
+                <span class="contact-method-copy"><b>WhatsApp</b><small>Chat directly with our team</small></span>
+                <span class="contact-method-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="contact-method-card contact-address-card">
+                <span class="contact-method-icon" aria-hidden="true">⌖</span>
+                <span class="contact-method-copy"><b>Visit us</b><small>Ramanthapur, Hyderabad, Telangana, India</small></span>
+              </div>
+            </div>
+            <div class="contact-info-footer"><span></span>Here to help you take the next step</div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <form id="enquiryForm" class="enquiry-form contact-enquiry-form" novalidate>
+            <div class="contact-form-heading">
+              <span class="eyebrow">Start a project</span>
+              <h2>Tell us what you have in mind.</h2>
+              <p>Fill in the details below and we’ll be in touch to continue the conversation.</p>
+            </div>
+            <div class="row g-3">
+              <div class="col-md-6"><label for="fullName">Full Name</label><input id="fullName" name="fullName" required maxlength="120" autocomplete="name" placeholder="Your name"></div>
+              <div class="col-md-6"><label for="phoneNumber">Phone Number</label><input id="phoneNumber" name="phoneNumber" required maxlength="20" autocomplete="tel" placeholder="Your phone number"></div>
+              <div class="col-md-6"><label for="emailAddress">Email Address</label><input id="emailAddress" name="emailAddress" type="email" required maxlength="180" autocomplete="email" placeholder="you@example.com"></div>
+              <div class="col-md-6">
+                <label for="serviceRequired">Service Required</label>
+                <select id="serviceRequired" name="serviceRequired" required>
+                  <option value="">Choose a service</option>
+                  <option>Website Development</option><option>SEO</option><option>Social Media Marketing</option>
+                  <option>Content Marketing</option><option>Email Marketing</option><option>Google Ads</option>
+                  <option>Facebook and Instagram Ads</option>
+                </select>
+              </div>
+              <div class="col-12"><label for="message">Message</label><textarea id="message" name="message" rows="5" required maxlength="4000" placeholder="Tell us about your goals, ideas, or questions..."></textarea></div>
+              <div class="col-12 contact-submit-row">
+                <button class="btn btn-primary-soft" type="submit">Send Enquiry <span aria-hidden="true">→</span></button>
+                <div id="formStatus" class="form-status" role="status"></div>
+                <small>Your details will only be used to respond to your enquiry.</small>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-map-section">
+    <div class="container">
+      <div class="contact-map-heading"><div><span class="eyebrow">Find us</span><h2>Based in Hyderabad.</h2></div><span>Ramanthapur, Telangana, India</span></div>
+      <div class="contact-map-frame">
+        <iframe title="Map of Ramanthapur Hyderabad" src="https://www.google.com/maps?q=Ramanthapur%20Hyderabad%20Telangana%20India&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+<th:block th:replace="~{fragments :: scripts}"></th:block>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" shape-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="silver" x1="7" y1="23" x2="57" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset=".48" stop-color="#9DA8B8"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="13" y1="10" x2="53" y2="54" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset=".52" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#5B21B6"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientTransform="matrix(0 44 -42 0 23 14)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset=".55" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#3B167D"/>
+    </radialGradient>
+    <linearGradient id="letter" x1="19" y1="19" x2="45" y2="47" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9E1FF"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="32" rx="28" ry="10" stroke="url(#silver)" stroke-width="3" transform="rotate(-22 32 32)"/>
+  <circle cx="32" cy="32" r="23.5" fill="#28134F" stroke="url(#rim)" stroke-width="2"/>
+  <circle cx="32" cy="32" r="20.5" fill="url(#orb)"/>
+  <ellipse cx="25" cy="20" rx="8" ry="3.5" fill="#FFFFFF" opacity=".22" transform="rotate(-28 25 20)"/>
+  <path d="M19 43V21h4l18 17V21h4v22h-4L23 26v17h-4Z" fill="url(#letter)"/>
+</svg>

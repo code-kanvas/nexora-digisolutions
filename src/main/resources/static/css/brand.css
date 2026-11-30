@@ -1,0 +1,38 @@
+.navbar-brand.nexora-brand-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  padding: 0;
+  letter-spacing: normal;
+}
+
+.nexora-full-logo {
+  display: block;
+  width: 205px;
+  height: 74px;
+  object-fit: contain;
+}
+
+.nexora-chat-mark {
+  display: block;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 12px rgba(139, 92, 246, .34));
+}
+
+@media (max-width: 991px) {
+  .nexora-full-logo {
+    width: 190px;
+    height: 68px;
+  }
+}
+
+@media (max-width: 520px) {
+  .nexora-full-logo {
+    width: 180px;
+    height: 65px;
+  }
+}

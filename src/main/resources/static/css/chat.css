@@ -1,0 +1,31 @@
+.nexora-chat{position:fixed;z-index:1050;left:24px;bottom:24px;font-family:Inter,Arial,sans-serif;color:#15203a}
+.nexora-chat-panel{position:absolute;left:0;bottom:76px;width:min(380px,calc(100vw - 32px));height:min(560px,calc(100vh - 130px));min-height:360px;display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(133,151,255,.25);border-radius:22px;background:#fff;box-shadow:0 24px 80px rgba(13,20,50,.28);animation:chat-panel-in .22s ease-out}
+.nexora-chat-panel[hidden]{display:none}
+.nexora-chat-header{display:flex;align-items:center;gap:12px;padding:17px 18px;background:linear-gradient(120deg,#171d49,#343d87);color:#fff}
+.nexora-chat-mark{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:linear-gradient(140deg,#8c92ff,#606bff);font:700 22px "Space Grotesk",sans-serif;box-shadow:0 6px 20px rgba(107,121,255,.35)}
+.nexora-chat-header h2{margin:0;font:700 16px "Space Grotesk",sans-serif}
+.nexora-chat-header p{margin:4px 0 0;color:#d4dcff;font-size:12px}
+.nexora-chat-header p i{display:inline-block;width:7px;height:7px;margin-right:5px;border-radius:50%;background:#56e3af;box-shadow:0 0 0 3px rgba(86,227,175,.15)}
+.nexora-chat-close{margin-left:auto;border:0;background:transparent;color:#fff;font-size:25px;line-height:1;opacity:.8}
+.nexora-chat-close:hover{opacity:1}
+.nexora-chat-messages{flex:1;overflow:auto;padding:20px 16px 14px;background:radial-gradient(circle at 100% 0,rgba(113,125,255,.08),transparent 40%),#f7f8fc;scroll-behavior:smooth}
+.nexora-chat-message{width:fit-content;max-width:88%;margin:0 0 12px;padding:11px 14px;border-radius:16px 16px 16px 5px;background:#fff;color:#35415d;box-shadow:0 4px 14px rgba(31,43,86,.07);font-size:13px;line-height:1.55;overflow-wrap:anywhere}
+.nexora-chat-message p{margin:0;white-space:pre-wrap}
+.nexora-chat-message.user{margin-left:auto;border-radius:16px 16px 5px 16px;background:linear-gradient(135deg,#5968ee,#7b72f4);color:#fff}
+.nexora-chat-message.pending{color:#697490;font-style:italic}
+.nexora-chat-handoff{display:flex;justify-content:space-between;gap:8px;padding:10px 17px;border-top:1px solid #edf0f7;color:#697490;font-size:11px;text-decoration:none}
+.nexora-chat-handoff span{color:#5968df;font-weight:700}
+.nexora-chat-handoff:hover span{text-decoration:underline}
+.nexora-chat-form{display:flex;align-items:flex-end;gap:9px;padding:12px 14px 6px;border-top:1px solid #edf0f7}
+.nexora-chat-form textarea{flex:1;max-height:100px;resize:vertical;border:1px solid #e1e5f0;border-radius:13px;padding:11px 12px;outline:none;color:#202b48;font:13px/1.45 Inter,Arial,sans-serif}
+.nexora-chat-form textarea:focus{border-color:#747ff3;box-shadow:0 0 0 3px rgba(116,127,243,.12)}
+.nexora-chat-form button{display:grid;flex:0 0 40px;place-items:center;width:40px;height:40px;border:0;border-radius:13px;background:linear-gradient(135deg,#5968ee,#8175f5);color:white;font-size:22px;transition:transform .2s,opacity .2s}
+.nexora-chat-form button:hover:not(:disabled){transform:translateY(-2px)}
+.nexora-chat-form button:disabled{cursor:wait;opacity:.55}
+.nexora-chat-note{margin:0;padding:0 16px 12px;color:#929bb0;text-align:center;font-size:10px}
+.nexora-chat-toggle{display:flex;align-items:center;gap:10px;padding:11px 17px 11px 12px;border:1px solid rgba(255,255,255,.28);border-radius:999px;background:linear-gradient(130deg,#202958,#5867e8);color:#fff;box-shadow:0 10px 30px rgba(36,48,123,.3);font:600 13px Inter,Arial,sans-serif;transition:transform .2s,box-shadow .2s}
+.nexora-chat-toggle:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(36,48,123,.38)}
+.nexora-chat-toggle-icon{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.16);font-size:20px}
+@keyframes chat-panel-in{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:translateY(0) scale(1);opacity:1}}
+@media(max-width:520px){.nexora-chat{left:12px;bottom:14px}.nexora-chat-panel{bottom:68px;width:calc(100vw - 24px);height:min(540px,calc(100dvh - 100px));min-height:330px}.nexora-chat-toggle{padding:9px 14px 9px 9px}.nexora-chat-toggle-icon{width:32px;height:32px}}
+@media(prefers-reduced-motion:reduce){.nexora-chat-panel,.nexora-chat-toggle,.nexora-chat-form button{animation:none;transition:none}.nexora-chat-messages{scroll-behavior:auto}}

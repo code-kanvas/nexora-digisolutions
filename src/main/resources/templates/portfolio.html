@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{fragments :: head('Portfolio | Nexora DigiSolutions')}"></head>
+<body>
+<header th:replace="~{fragments :: header('portfolio')}"></header>
+<main>
+    <section class="portfolio-hero">
+        <div class="container portfolio-hero-grid">
+            <div class="portfolio-hero-copy">
+                <span class="eyebrow">Portfolio · Digital experiences</span>
+                <h1>Make your next<br><span>move matter.</span></h1>
+                <p>Explore concept work shaped by smart strategy, thoughtful design, and the people behind every growing business.</p>
+                <a class="btn btn-primary-soft" href="#selected-work">Explore selected work <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="portfolio-hero-art portfolio-3d-scene" aria-label="Floating images of digital marketing work and modern offices">
+                <div class="portfolio-orbit portfolio-orbit-one"></div>
+                <div class="portfolio-orbit portfolio-orbit-two"></div>
+                <figure class="portfolio-float-image portfolio-float-image-main">
+                    <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                         alt="Bright modern office with a collaborative team workspace" fetchpriority="high">
+                    <figcaption><span class="portfolio-float-icon" aria-hidden="true">✦</span><span>Creative workspaces<small>Ideas start together</small></span></figcaption>
+                </figure>
+                <figure class="portfolio-float-image portfolio-float-image-analytics">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                         alt="Laptop displaying digital marketing charts and analytics" loading="lazy">
+                    <figcaption><span class="portfolio-float-icon" aria-hidden="true">↗</span><span>Marketing analytics<small>Clarity for every campaign</small></span></figcaption>
+                </figure>
+                <figure class="portfolio-float-image portfolio-float-image-team">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                         alt="Marketing team collaborating in a bright office" loading="lazy">
+                    <figcaption><span class="portfolio-live-dot"></span><span>Strategy &amp; creativity<small>Built around your goals</small></span></figcaption>
+                </figure>
+                <div class="portfolio-scene-caption"><span>Digital ideas, in motion</span><span aria-hidden="true">✳</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section portfolio-work" id="selected-work">
+        <div class="container">
+            <div class="portfolio-work-heading">
+                <div>
+                    <span class="eyebrow">Selected concepts</span>
+                    <h2>Work with a little <span>extra spark.</span></h2>
+                </div>
+                <p>Three sample directions for brands ready to grow their digital presence.</p>
+            </div>
+            <div class="alert-demo mb-4">Demonstration projects only. These sample concepts are not represented as completed company client work.</div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <article class="project-card project-card-3d">
+                        <div class="project-visual">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                                 alt="Digital marketing analytics dashboard on a laptop" loading="lazy">
+                            <span class="project-type">Growth strategy</span>
+                            <span class="project-visual-mark" aria-hidden="true">01</span>
+                        </div>
+                        <div class="project-info">
+                            <p>Demonstration · Digital marketing</p>
+                            <h3>Aurum Commerce</h3>
+                            <p>A considered growth concept pairing clear analytics with a polished online storefront.</p>
+                            <div class="tech-tags"><span>Analytics</span><span>SEO</span><span>Conversion</span></div>
+                            <button class="text-link project-detail" type="button" data-project="Aurum Commerce">Explore concept <span aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <article class="project-card project-card-3d">
+                        <div class="project-visual">
+                            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                                 alt="Marketing team sharing ideas around a table in an office" loading="lazy">
+                            <span class="project-type">Lead generation</span>
+                            <span class="project-visual-mark" aria-hidden="true">02</span>
+                        </div>
+                        <div class="project-info">
+                            <p>Demonstration · Brand experience</p>
+                            <h3>Urban Lead Platform</h3>
+                            <p>A welcoming lead-generation experience inspired by real conversations and local communities.</p>
+                            <div class="tech-tags"><span>Campaigns</span><span>Landing pages</span><span>CRM</span></div>
+                            <button class="text-link project-detail" type="button" data-project="Urban Lead Platform">Explore concept <span aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <article class="project-card project-card-3d">
+                        <div class="project-visual">
+                            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                                 alt="Sunlit creative office with an inviting shared workspace" loading="lazy">
+                            <span class="project-type">Local visibility</span>
+                            <span class="project-visual-mark" aria-hidden="true">03</span>
+                        </div>
+                        <div class="project-info">
+                            <p>Demonstration · Digital marketing</p>
+                            <h3>Nexa Local Growth</h3>
+                            <p>A practical local-growth concept connecting search visibility with a consistent brand story.</p>
+                            <div class="tech-tags"><span>Local SEO</span><span>Content</span><span>Responsive UI</span></div>
+                            <button class="text-link project-detail" type="button" data-project="Nexa Local Growth">Explore concept <span aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-panel">
+                <div><span class="eyebrow">Your project could be next</span><h2>Let’s create something purposeful.</h2></div>
+                <a class="btn btn-primary-soft" href="/contact">Discuss a Project</a>
+            </div>
+        </div>
+    </section>
+</main>
+<footer th:replace="~{fragments :: footer}"></footer>
+<th:block th:replace="~{fragments :: scripts}"></th:block>
+</body>
+</html>

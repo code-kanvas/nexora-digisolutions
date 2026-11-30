@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head th:fragment="head(title)">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title th:text="${title}">Nexora DigiSolutions</title>
+  <meta name="description" content="Nexora DigiSolutions - digital marketing and website development">
+  <link rel="icon" type="image/svg+xml" href="/images/nexora-favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="/css/nexora.css">
+  <link rel="stylesheet" href="/css/chat.css">
+  <link rel="stylesheet" href="/css/brand.css">
+</head>
+<body>
+<header th:fragment="header(active)">
+  <nav class="navbar navbar-expand-lg fixed-top" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand nexora-brand-logo" href="/"><img class="nexora-full-logo" src="/images/nexora-logo.svg" alt="Nexora DigiSolutions"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" th:classappend="${active == 'home'} ? 'active'" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link" th:classappend="${active == 'about'} ? 'active'" href="/about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" th:classappend="${active == 'services'} ? 'active'" href="/services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" th:classappend="${active == 'portfolio'} ? 'active'" href="/portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" th:classappend="${active == 'contact'} ? 'active'" href="/contact">Contact Us</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-primary-soft" href="/contact">Get Free Consultation</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+<footer th:fragment="footer" class="footer">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4"><a class="navbar-brand nexora-brand-logo" href="/"><img class="nexora-full-logo" src="/images/nexora-logo.svg" alt="Nexora DigiSolutions"></a><p class="mt-3">Digital marketing and website development solutions built to help ambitious businesses grow.</p></div>
+      <div class="col-6 col-lg-2"><h6>Explore</h6><a href="/about">About Us</a><a href="/services">Services</a><a href="/portfolio">Portfolio</a><a href="/contact">Contact</a></div>
+      <div class="col-6 col-lg-3"><h6>Services</h6><a href="/services">Web Development</a><a href="/services">SEO</a><a href="/services">Social Media</a><a href="/services">Paid Advertising</a></div>
+      <div class="col-lg-3"><h6>Contact</h6><p>Ramanthapur, Hyderabad, Telangana, India</p><a href="tel:+916303180265">+91 6303180265</a><a href="mailto:nexoradigisolutions07@gmail.com">nexoradigisolutions07@gmail.com</a></div>
+    </div>
+    <div class="footer-bottom"><span>&copy; <span th:text="${#temporals.format(#temporals.createNow(), 'yyyy')}">2026</span> Nexora DigiSolutions Private Limited</span><span>Privacy • Terms</span></div>
+  </div>
+</footer>
+<th:block th:fragment="scripts">
+  <a class="whatsapp-float" href="https://wa.me/916303180265?text=Hello%20Nexora%20DigiSolutions!%20I%20am%20interested%20in%20your%20digital%20marketing%20and%20website%20development%20services.%20Please%20share%20more%20details." target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><span>Chat with Us</span><b class="whatsapp-avatar"><img src="/images/pic07.jpeg" alt="" aria-hidden="true"><i class="whatsapp-avatar-badge" aria-hidden="true">WA</i></b></a>
+  <div class="nexora-chat" data-nexora-chat>
+    <section class="nexora-chat-panel" id="nexoraChatPanel" aria-labelledby="nexoraChatTitle" aria-label="Nexora chat" hidden>
+      <header class="nexora-chat-header">
+        <img class="nexora-chat-mark" src="/images/nexora-favicon.svg" alt="" aria-hidden="true">
+        <div><h2 id="nexoraChatTitle">Nexora Assistant</h2><p><i aria-hidden="true"></i> Here to help</p></div>
+        <button class="nexora-chat-close" type="button" data-chat-close aria-label="Close chat">&times;</button>
+      </header>
+      <div class="nexora-chat-messages" data-chat-messages role="log" aria-live="polite" aria-relevant="additions text" aria-label="Chat messages">
+        <div class="nexora-chat-message assistant"><p>Hi! I can help with Nexora's services, websites, and digital marketing. What would you like to grow?</p></div>
+      </div>
+      <a class="nexora-chat-handoff" href="/contact">Want to talk to our team? <span>Contact us &rarr;</span></a>
+      <form class="nexora-chat-form" data-chat-form>
+        <label class="visually-hidden" for="nexoraChatInput">Your message</label>
+        <textarea id="nexoraChatInput" name="message" rows="1" maxlength="2000" placeholder="Type your message..." required></textarea>
+        <button type="submit" data-chat-send aria-label="Send message"><span aria-hidden="true">&rarr;</span></button>
+      </form>
+      <p class="nexora-chat-note">Please don't share passwords or payment details.</p>
+    </section>
+    <button class="nexora-chat-toggle" type="button" data-chat-toggle aria-expanded="false" aria-controls="nexoraChatPanel">
+      <span class="nexora-chat-toggle-icon" aria-hidden="true">&#9993;</span><span>Chat with us</span>
+    </button>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="/js/nexora.js"></script>
+  <script src="/js/chat.js"></script>
+</th:block>
+</body>
+</html>

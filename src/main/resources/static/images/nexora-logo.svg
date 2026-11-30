@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" fill="none" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <linearGradient id="silver" x1="13" y1="45" x2="116" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset=".48" stop-color="#9EA9B8"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="39" y1="30" x2="94" y2="101" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset=".52" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#5B21B6"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0" cy="0" r="1" gradientTransform="matrix(0 68 -66 0 49 37)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset=".52" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#3B167D"/>
+    </radialGradient>
+    <linearGradient id="letter" x1="45" y1="42" x2="88" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E9E1FF"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="66" cy="64" rx="49" ry="17" stroke="url(#silver)" stroke-linecap="round" stroke-width="3" transform="rotate(-22 66 64)"/>
+  <circle cx="66" cy="64" r="34" fill="#28134F" stroke="url(#rim)" stroke-width="2.5"/>
+  <circle cx="66" cy="64" r="29.5" fill="url(#orb)"/>
+  <ellipse cx="56" cy="47" rx="12" ry="5" fill="#FFFFFF" opacity=".23" transform="rotate(-28 56 47)"/>
+  <path d="M48 81V47h6l25 24V47h6v34h-6L54 57v24h-6Z" fill="url(#letter)"/>
+  <text x="136" y="62" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">
+    <tspan fill="#7C3AED">NEX</tspan><tspan fill="#7C3AED">ORA</tspan>
+  </text>
+  <path d="M136 74H176" stroke="#C4B5FD" stroke-linecap="round" stroke-width="2.5"/>
+  <text x="136" y="101" fill="#FFFFFF" font-family="Arial Black, Arial, Helvetica, sans-serif" font-size="16" font-weight="900" letter-spacing="1.5">DIGISOLUTIONS</text>
+</svg>
