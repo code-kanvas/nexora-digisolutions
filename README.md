@@ -1,65 +1,56 @@
-# Nexora DigiSolutions
+# Nexora Digi Solutions
 
-Spring Boot 3.5 / Java 21 application for Nexora DigiSolutions Private Limited.
+**Where Ambition Meets Craft.**
 
-## Run locally
+Built on a belief that every business deserves a digital presence that commands respect.
 
-```powershell
-.\mvnw.cmd spring-boot:run
-```
+Nexora Digi Solutions is a creative studio where strategy meets craft. We are not just another agency — we are a digital partner who holds the same standards for your brand as you hold for your business.
 
-The default configuration uses a local H2 database for immediate startup. Open `http://localhost:8080`.
+Every output we create is measured against one question: *Does this make the client's brand undeniable?*
 
-Default admin credentials are configurable with `ADMIN_USERNAME` and `ADMIN_PASSWORD`. The application creates the initial admin account at startup; no public registration endpoint exists.
+🌐 **Live Website:** https://nexoradigisolutions.com
 
-## MySQL
+---
 
-Set `DB_URL`, `DB_USERNAME`, and `DB_PASSWORD`, for example:
+## 🚀 What We Do - One Studio. Complete Capability.
 
-`DB_URL=jdbc:mysql://localhost:3306/nexora_digisolutions?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC`
+Brand, Web, Content, Marketing, Photography — all under one roof. No need to brief three different suppliers. One voice, one vision, executed with cohesion.
 
-Create the database if needed:
+### 1. Brand Identity
+Logo, naming, messaging, and complete visual identity. We build brands that people remember and trust.
 
-```sql
-CREATE DATABASE nexora_digisolutions CHARACTER SET utf8mb4;
-```
+### 2. Web Design & Development
+Fast, modern, mobile-friendly websites built from scratch. No templates, no recycled concepts — 100% bespoke work.
 
-Hibernate updates the schema automatically.
+### 3. Content & Marketing
+SEO, social media, and full-scale digital marketing that drives measurable growth and builds lasting brand equity.
 
-## External integrations
+### 4. Photography & Creative
+Premium visuals and creative content that make your brand look undeniable.
 
-### SMTP
+### 5. Tourism & OTA Onboarding
+Complete setup for travel agencies, hotels & tour operators on 【entity-MakeMyTrip¦canonical_name=MakeMyTrip】, 【entity-Booking.com¦canonical_name=Booking.com】 & 【entity-Goibibo¦canonical_name=Goibibo】.
 
-Set `SMTP_HOST`, `SMTP_PORT`, `SMTP_USERNAME`, `SMTP_PASSWORD`, and `NOTIFICATION_EMAIL`. Gmail requires an App Password; normal account passwords may not work.
+---
 
-### Google Sheets
+## 💎 Why Nexora? - Different by Design
 
-Create a Google Cloud service account, enable Google Sheets API, download its JSON key, share the target spreadsheet with the service account email, and set:
+* **Uncompromising Quality:** Every deliverable is held to a premium standard — not what's easiest to deliver.
+* **Client-First Partnership:** We are a partner, not a vendor. Your success is the measure of our work.
+* **100% Bespoke Work:** Every brand, every website, every campaign is built from scratch around your business.
+* **20+ Specialities:** One team for all your digital needs.
 
-- `GOOGLE_CREDENTIALS_PATH`
-- `GOOGLE_SPREADSHEET_ID`
-- `GOOGLE_SHEET_NAME`
+## 🎯 Our Mission
+To partner with ambitious businesses and deliver digital solutions of genuine premium quality — work that builds lasting brand equity, drives measurable growth, and reflects the standard our clients deserve.
 
-The spreadsheet must contain a sheet named by `GOOGLE_SHEET_NAME`.
+## 👁️ Our Vision
+To become the defining creative and digital partner for a generation of businesses that refuse to be ordinary.
 
-### WhatsApp Business Cloud API
+## 🛠️ Tech Stack
+HTML, CSS, JavaScript, Java, Spring Boot, MySQL, GitHub, Railway
 
-Register an approved Meta WhatsApp Business app and obtain:
+## 📞 Work With Us
+**Location:** Guntur, Andhra Pradesh, India
+**Website:** nexoradigisolutions.com
 
-- a permanent or managed access token
-- phone-number ID
-- webhook verify token
-
-Set `WHATSAPP_ACCESS_TOKEN`, `WHATSAPP_PHONE_NUMBER_ID`, and `WHATSAPP_VERIFY_TOKEN`. Configure `https://your-domain/api/whatsapp/webhook` in Meta with the same verify token and subscribe to messages.
-
-### Website chat
-
-Set `OPENAI_API_KEY` in the server environment to enable the website chat. `OPENAI_MODEL` is optional and defaults to `gpt-4.1-mini`. The API key must never be placed in frontend code. If the key is not configured, the chat directs visitors to the contact page or WhatsApp.
-
-### Excel
-
-The report is generated at `EXCEL_REPORT_PATH` and can be downloaded by authenticated admins.
-
-## Security
-
-Admin routes use Spring Security form login and BCrypt password hashing. CSRF is enabled for browser forms and disabled only for the documented JSON and webhook API endpoints.
+> Let's make your brand undeniable.
